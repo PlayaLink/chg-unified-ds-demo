@@ -1,15 +1,35 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides project runtime context for `chg-unified-ds-demo`.
 
-## Important: Do Not Modify This File
+## Project Overview
 
-**Do NOT duplicate the cursor rules into this file.** The `.cursor/rules/` directory is the single source of truth for all project guidance. This file should only point to those rules, not replicate them.
+`chg-unified-ds-demo` is a Vite React app that showcases `@oxymormon/chg-unified-ds`
+across CHG brand themes.
 
-**When running `/init`:** Do not "improve" this file by consolidating or summarizing the cursor rules here. The current structure is intentional. If `/init` suggests creating a comprehensive CLAUDE.md with commands, architecture, etc., decline - that information already exists in `.cursor/rules/` and should not be duplicated. If you have suggestions on how to improve our documentation and rules, suggest those edits in `.cursor/rules/` directly, rather than suggest making changes to CLAUDE.md.
+## Commands
 
-## Instructions
+```bash
+npm run dev      # Start Vite dev server
+npm run build    # Type-check and build
+npm run lint     # Run ESLint
+npm run preview  # Preview production build
+```
 
-Read all files in `.cursor/rules/` directory for project-specific guidance. These rules are the authoritative source for development patterns, commands, and conventions.
+## Tech Stack
 
-When updating project rules, edit the appropriate file in `.cursor/rules/` rather than this file.
+- React 19 + TypeScript
+- Vite 7
+- Tailwind CSS 4
+- `@oxymormon/chg-unified-ds`
+
+## Key Files
+
+- `src/App.tsx` demo surface and theme switching
+- `src/index.css` token/theme imports and Tailwind config wiring
+- `vite.config.ts` Vite config
+
+## Instruction Sources
+
+- Agent behavior/process rules are inherited from `/Users/jengland/claude/chg/AGENTS.md`.
+- Keep this file focused on runtime context and local workflow only.
